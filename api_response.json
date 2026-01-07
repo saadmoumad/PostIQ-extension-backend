@@ -1,0 +1,97 @@
+{
+  "homeStatus": "FOR_RENT",
+  "homeType": "APARTMENT",
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "price": 1095,
+  "currency": "USD",
+  "address": {
+    "streetAddress": "5511 N Kenmore Ave #405",
+    "city": "Chicago",
+    "state": "IL",
+    "zipcode": "60640",
+    "neighborhood": null,
+    "community": null,
+    "subdivision": null
+  },
+  "description": "Property is located in the heart of Edgewater! Steps to the lake! Walking distance to the redline el and all the shops that Bryn Mawr has to offer!\n\n1 year lease.",
+  "livingArea": 400,
+  "laundryFeatures": [
+    "Shared"
+  ],
+  "parkingFeatures": [
+    "None"
+  ],
+  "parkingCapacity": 0,
+  "coolingFeatures": null,
+  "hasCooling": null,
+  "heatingFeatures": [
+    "Heat Pump"
+  ],
+  "hasHeating": true,
+  "images": {
+    "800": [
+      "https://photos.zillowstatic.com/fp/51312f62c19c1b19f8f1fb1b476e1f1e-d_d.webp",
+      "https://photos.zillowstatic.com/fp/30577c97c920ea0f162b6936c97ebf78-d_d.webp",
+      "https://photos.zillowstatic.com/fp/1c2193921c94d65dea37dcd63a135549-d_d.webp",
+      "https://photos.zillowstatic.com/fp/0233fefeb385278b2b64141cb314af4c-d_d.webp",
+      "https://photos.zillowstatic.com/fp/0c318769bcf365ac08f2f8ee6e8dc65c-d_d.webp",
+      "https://photos.zillowstatic.com/fp/66d5568e761ea45e811da5e682b3fae5-d_d.webp",
+      "https://photos.zillowstatic.com/fp/a092d685b3f6c9dc9475769ed09f99af-d_d.webp",
+      "https://photos.zillowstatic.com/fp/08527a946a1474525bb5bbffb8e69bad-d_d.webp",
+      "https://photos.zillowstatic.com/fp/02401ae1dfa2aa4c932b887346dfbdbe-d_d.webp",
+      "https://photos.zillowstatic.com/fp/7d33858ec9d4c0c714cde2b2c4e6c4c6-d_d.webp",
+      "https://photos.zillowstatic.com/fp/0a3191234af9c07a7851f1792a9c2fd6-d_d.webp"
+    ],
+    "1024": [
+      "https://photos.zillowstatic.com/fp/51312f62c19c1b19f8f1fb1b476e1f1e-o_a.webp",
+      "https://photos.zillowstatic.com/fp/30577c97c920ea0f162b6936c97ebf78-o_a.webp",
+      "https://photos.zillowstatic.com/fp/1c2193921c94d65dea37dcd63a135549-o_a.webp",
+      "https://photos.zillowstatic.com/fp/0233fefeb385278b2b64141cb314af4c-o_a.webp",
+      "https://photos.zillowstatic.com/fp/0c318769bcf365ac08f2f8ee6e8dc65c-o_a.webp",
+      "https://photos.zillowstatic.com/fp/66d5568e761ea45e811da5e682b3fae5-o_a.webp",
+      "https://photos.zillowstatic.com/fp/a092d685b3f6c9dc9475769ed09f99af-o_a.webp",
+      "https://photos.zillowstatic.com/fp/08527a946a1474525bb5bbffb8e69bad-o_a.webp",
+      "https://photos.zillowstatic.com/fp/02401ae1dfa2aa4c932b887346dfbdbe-o_a.webp",
+      "https://photos.zillowstatic.com/fp/7d33858ec9d4c0c714cde2b2c4e6c4c6-o_a.webp",
+      "https://photos.zillowstatic.com/fp/0a3191234af9c07a7851f1792a9c2fd6-o_a.webp"
+    ],
+    "1344": [
+      "https://photos.zillowstatic.com/fp/51312f62c19c1b19f8f1fb1b476e1f1e-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/30577c97c920ea0f162b6936c97ebf78-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/1c2193921c94d65dea37dcd63a135549-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/0233fefeb385278b2b64141cb314af4c-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/0c318769bcf365ac08f2f8ee6e8dc65c-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/66d5568e761ea45e811da5e682b3fae5-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/a092d685b3f6c9dc9475769ed09f99af-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/08527a946a1474525bb5bbffb8e69bad-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/02401ae1dfa2aa4c932b887346dfbdbe-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/7d33858ec9d4c0c714cde2b2c4e6c4c6-uncropped_scaled_within_1344_1008.webp",
+      "https://photos.zillowstatic.com/fp/0a3191234af9c07a7851f1792a9c2fd6-uncropped_scaled_within_1344_1008.webp"
+    ],
+    "1536": [
+      "https://photos.zillowstatic.com/fp/51312f62c19c1b19f8f1fb1b476e1f1e-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/30577c97c920ea0f162b6936c97ebf78-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/1c2193921c94d65dea37dcd63a135549-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/0233fefeb385278b2b64141cb314af4c-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/0c318769bcf365ac08f2f8ee6e8dc65c-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/66d5568e761ea45e811da5e682b3fae5-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/a092d685b3f6c9dc9475769ed09f99af-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/08527a946a1474525bb5bbffb8e69bad-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/02401ae1dfa2aa4c932b887346dfbdbe-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/7d33858ec9d4c0c714cde2b2c4e6c4c6-uncropped_scaled_within_1536_1152.webp",
+      "https://photos.zillowstatic.com/fp/0a3191234af9c07a7851f1792a9c2fd6-uncropped_scaled_within_1536_1152.webp"
+    ]
+  },
+  "availability_date": "2025-12-01",
+  "allowed_pets": [
+    "No Pets"
+  ],
+  "homeType_mapped": "Flat/apartment",
+  "laundryFeatures_mapped": "Washing machine/dryer",
+  "parkingFeatures_mapped": "Garage parking",
+  "coolingFeatures_mapped": "None",
+  "heatingFeatures_mapped": "Central heating",
+  "is_cat_friendly": false,
+  "is_dog_friendly": false
+}
